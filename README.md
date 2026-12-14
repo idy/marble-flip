@@ -32,3 +32,11 @@ The executable starts in src/main.rs. Store metadata lives in gizlet.toml. Pushi
 ## Rights
 
 Copyright © 2026 idy. [MIT](LICENSE) for source code. Original game art and sound effects are separately copyrighted. See [asset notices](ASSETS.md).
+
+## Implementation and captures
+
+- `src/game.rs` owns controller flow, the replay event log and table accounting. `src/sim.rs` owns collisions, drops, charging, eliminations and the deterministic 120 Hz clock. The Duel Lab comeback uses seed 994279.
+- `src/ui.rs` renders the same field and controls for every target. `src/audio.rs` synthesizes the sounds. The browser reads input and stores language and sound preferences via the Gizlet guest SDK. The native game uses GIZLET_LANG and GIZLET_SAVE_DIR.
+- `GIZLET_LANG=zh-CN MARBLE_CAPTURE=target/captures ./scripts/dev.sh run --release` captures the game in a hidden desktop window at 640×480, 1024×768 and 1280×720. See store/key-art.md for the exact scenes. Captures use real seeded rounds without modifying user saves.
+- `scripts/font.py /path/to/full/GizletSans-Bold.ttf` (Python with fonttools 4.69.1) regenerates the fallback font after UI changes. The Runtime 1 font takes precedence when available. The source font and notices are in ASSETS.md.
+- The release workflow runs Rust tests, compiles and packages ARM64 and WebAssembly and runs browser tests in both page modes before handing both packages to the Store publisher.
