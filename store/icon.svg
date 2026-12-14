@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <radialGradient id="red" cx=".36" cy=".25" r=".8">
+    <stop stop-color="#ffa276"/><stop offset=".41" stop-color="#ff7666"/>
+    <stop offset=".78" stop-color="#ff4c57"/><stop offset="1" stop-color="#e53760"/>
+  </radialGradient>
+  <radialGradient id="blue" cx=".62" cy=".18" r=".85">
+    <stop stop-color="#b9fcff"/><stop offset=".42" stop-color="#75bfff"/>
+    <stop offset="1" stop-color="#4375ef"/>
+  </radialGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="5" cy="5" r="3"/><circle cx="15" cy="15" r="3"/>
+  </pattern>
+
+  <!-- Both faces use a three-quarter view. Coordinates are relative to the ball center. -->
+  <g id="chomper">
+    <circle cy="8" r="335" fill="#191d31" stroke="#fffdee" stroke-width="28"/>
+    <circle cy="9" r="336" fill="#191d31"/>
+    <circle r="322" fill="url(#red)"/>
+    <path fill="#b32a57" d="M-318-50A322 322 0 1 0 320-36C292 120 164 213 40 215C-137 218-263 121-318-50Z"/>
+    <path fill="#f93d58" d="M-321-20A322 322 0 0 0 262 187C-43 321-203 130-321-20Z"/>
+    <path fill="#ff7267" d="M-288 144Q-122 342 110 281C-44 337-206 287-288 144Z"/>
+    <path fill="url(#dots)" opacity=".11" d="M-300 86C-180 151-98 196-31 204L94 284C-77 333-252 248-300 86Z"/>
+    <path fill="#ffb082" d="M-320 27A322 322 0 0 1 216-239C67-346-110-296-205-204C-273-139-293-38-320 27Z"/>
+    <path fill="#ffdfaf" d="M-309-80A322 322 0 0 1 33-320C-146-310-244-225-309-80Z"/>
+    <path fill="#fff8de" d="M-283-64C-269-170-185-242-121-261C-75-276-58-236-96-220C-192-179-223-120-247-54C-255-28-288-32-283-64Z"/>
+    <ellipse cx="-275" cy="1" rx="14" ry="18" fill="#fff8de"/>
+    <path fill="#ffad83" d="M-256 77Q-251 95-227 125Q-200 158-225 153Q-267 124-271 85Q-272 60-256 77Z"/>
+
+    <!-- Cheeks, raised eyebrow, and the closer eye overlapping the far eye -->
+    <ellipse cx="-104" cy="-4" rx="55" ry="25" fill="#f34d50"/>
+    <g stroke="#bb3451" stroke-width="9" stroke-linecap="round">
+      <path d="M-132 4l13-20M-107 6l13-20M-82 6l11-17"/>
+    </g>
+    <path fill="#fffdef" stroke="#191d31" stroke-width="12" d="M111-102C110-170 146-206 196-192C248-178 279-86 242-42C213-8 110-8 111-102Z"/>
+    <path fill="#d1ddef" d="M147-148Q129-90 173-54Q203-30 234-44C208-10 119-28 119-101Q138-126 147-148Z"/>
+    <ellipse cx="211" cy="-90" rx="30" ry="44" fill="#191d31"/>
+    <ellipse cx="220" cy="-109" rx="10" ry="12" fill="#fff"/>
+    <path fill="#fffdef" stroke="#191d31" stroke-width="13" d="M-45-111C-44-172 1-209 55-199C103-191 145-144 140-89C135-35 87-8 37-14C-17-21-47-59-45-111Z"/>
+    <path fill="#d1ddef" d="M-37-106Q-16-33 69-36Q106-39 123-58C98-8 11-12-19-56Q-37-76-37-106Z"/>
+    <ellipse cx="82" cy="-86" rx="36" ry="52" fill="#191d31"/>
+    <ellipse cx="91" cy="-109" rx="12" ry="14" fill="#fff"/>
+    <g fill="none" stroke="#191d31" stroke-linecap="round">
+      <path stroke-width="19" d="M-43-202Q-3-242 44-234"/>
+      <path stroke-width="16" d="M132-235Q174-234 202-210"/>
+    </g>
+
+    <!-- The bright rim, dark throat, tongue and two teeth are separate shapes. -->
+    <path fill="#bd304f" d="M-114 39Q29 39 170 20C288-10 298 23 274 121Q228 283 80 256Q-57 226-114 39Z"/>
+    <path id="jaw" fill="#411c39" d="M-109 31C-43 56 144 26 220 6Q301-13 277 85C256 179 178 245 92 232C5 220-71 150-109 31Z"/>
+    <clipPath id="jawMask"><use xlink:href="#jaw"/></clipPath>
+    <g clip-path="url(#jawMask)">
+      <path fill="#221d37" d="M-62 22Q-57 142 173 173Q258 145 288 88L264-9Z"/>
+      <path fill="#fb5674" stroke="#191d31" stroke-width="10" d="M-49 161Q-7 88 62 153C118 110 209 176 182 247L-3 257Z"/>
+      <path fill="#ff9b95" d="M92 161C122 152 157 185 141 190C132 193 127 179 94 176Q70 168 92 161Z"/>
+      <path fill="none" stroke="#ac2e54" stroke-width="9" stroke-linecap="round" d="M63 155Q81 166 88 183"/>
+      <path fill="#fffbee" stroke="#191d31" stroke-width="10" d="M-58 29Q-45 78-16 104Q-3 116 7 105L49 32ZM176 8Q223 97 236 78Q261 45 258-12Z"/>
+    </g>
+    <use xlink:href="#jaw" fill="none" stroke="#191d31" stroke-width="14" style="fill-opacity:0"/>
+    <path fill="none" stroke="#191d31" stroke-width="16" stroke-linecap="round" d="M-135 58Q-137 27-97 15"/>
+  </g>
+
+  <!-- A smaller marble looking over its shoulder. -->
+  <g id="runner">
+    <circle cy="5" r="211" fill="#191d31" stroke="#fffdee" stroke-width="19"/>
+    <circle cy="6" r="213" fill="#191d31"/>
+    <circle r="201" fill="url(#blue)"/>
+    <path fill="#3050b2" d="M199-30A201 201 0 1 1-190-65C-184 90-72 143 44 121C132 104 179 51 199-30Z"/>
+    <path fill="#4674e3" d="M198-17Q155 111 16 133Q-127 136-186 68Q-125 180 15 157C122 139 186 50 198-17Z"/>
+    <path fill="#5eaeff" d="M181 75Q113 201-43 193Q107 219 181 75Z"/>
+    <path fill="url(#dots)" opacity=".13" d="M43 100L153 67Q118 160 7 184Z"/>
+    <path fill="#bbf6ff" d="M-150-133A201 201 0 0 1 193-55C99-197-61-171-150-133Z"/>
+    <path fill="#fffaf1" d="M56-162C89-164 149-116 164-71Q173-41 146-45Q130-49 118-79Q98-111 57-128C32-139 37-160 56-162Z"/>
+    <circle cx="165" cy="-14" r="11" fill="#fffaf1"/>
+    <path fill="#b8f6fc" d="M112 81Q119 71 129 77Q140 83 118 101Q96 111 112 81Z"/>
+
+    <g stroke="#191d31" stroke-linecap="round" fill="none">
+      <path d="M-173-67Q-153-107-121-112M-47-122Q-10-138 21-119" stroke-width="12"/>
+    </g>
+    <path fill="#fffdf3" stroke="#191d31" stroke-width="9" d="M-174-34C-166-86-111-106-91-67C-74-35-93 22-128 27C-162 32-181 6-174-34Z"/>
+    <ellipse cx="-146" cy="-19" rx="19" ry="29" transform="rotate(19 -146 -19)" fill="#191d31"/>
+    <circle cx="-151" cy="-29" r="8" fill="white"/>
+    <path fill="#fffdf3" stroke="#191d31" stroke-width="9" d="M-84-58C-60-105-2-111 18-69C41-21 5 35-44 28C-87 21-101-23-84-58Z"/>
+    <ellipse cx="-53" cy="-24" rx="21" ry="30" transform="rotate(15 -53 -24)" fill="#191d31"/>
+    <circle cx="-58" cy="-34" r="8" fill="white"/>
+    <g fill="none" stroke="#3455ad" stroke-linecap="round" stroke-width="7"><path d="M13 47l12-17M34 45l12-16M54 43l10-15"/></g>
+    <path fill="#331e39" stroke="#191d31" stroke-width="9" d="M-116 69C-92 29-48 38-39 75C-30 117-62 152-96 137C-123 125-132 96-116 69Z"/>
+    <path fill="#ff7184" d="M-112 107C-105 87-70 80-50 102C-56 131-95 151-112 107Z"/>
+    <path fill="#fffbee" d="M-97 58Q-82 46-63 54L-72 65L-81 61L-88 69Z"/>
+  </g>
+</defs>
+<!-- The label composition fits inside the launcher's rounded crop. -->
+<defs>
+  <linearGradient id="sun" x1=".25" x2=".8" y1=".8" y2=".1">
+    <stop stop-color="#ffb230"/><stop offset=".56" stop-color="#ffda55"/><stop offset="1" stop-color="#ffeb8a"/>
+  </linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#sun)"/>
+<g fill="#ffaf28">
+  <path d="M684 420L1024 930V1024H970ZM684 420L627 1024H787ZM684 420L0 318V178ZM684 420L141 0H304ZM684 420L412 0H532Z"/>
+</g>
+<g fill="#fff3bc">
+  <path d="M684 420L1024 610V696ZM684 420L940 0H1010ZM684 420L689 0H737Z"/>
+</g>
+<path fill="#ff9524" d="M0 802h78v28h80v64h115v75h138v55H0zM1024 620v404H666v-88h107v-45h85V755h106V620Z"/>
+<g fill="#fff9e0" stroke="#191d31" stroke-width="15">
+  <path d="M133 82q7 56 67 64q-55 8-67 68q-7-57-67-68q57-11 67-64Z"/>
+  <path d="M871 591q8 63 79 73q-66 11-79 81q-9-65-79-81q68-10 79-73Z"/>
+</g>
+<path d="M578 229L468 110L537 136L506 36L643 178L570 146Z" fill="#fffef4" stroke="#191d31" stroke-width="16"/>
+<use xlink:href="#chomper" transform="translate(388 571) rotate(-24) scale(1.09)"/>
+<use xlink:href="#runner" transform="translate(819 326) rotate(13) scale(.785)"/>
+<g fill="none" stroke="#191d31" stroke-width="20">
+  <path d="M689 928Q738 895 788 817M764 942Q802 912 831 866"/>
+</g>
+</svg>
