@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+args=()
+for argument in "$@"; do
+    case "$argument" in
+        -lgcc_s) args+=(-lunwind) ;;
+        -Wl,--fix-cortex-a53-843419|-Wl,-O1|--target=*) ;;
+        *) args+=("$argument") ;;
+    esac
+done
+exec zig cc -target aarch64-linux-gnu.2.36 -Wl,--allow-shlib-undefined "${args[@]}"

@@ -1,0 +1,80 @@
+id = "io.gizlet.idy.marble-flip"
+version = "0.1.0"
+name = "Marble Flip"
+kind = "app"
+category = "game"
+platform = "native"
+subcategories = ["arcade", "casual"]
+description = "Chase a rival across a shifting mosaic and swallow their marble. Time three power-ups against the CPU or pass one handheld around for a 2–5 player showdown."
+color = "#FFDA55"
+license = "MIT AND LicenseRef-Marble-Flip-Assets"
+runtime = 1
+icon = "store/icon.png"
+cover = "store/cover.png"
+screenshots = ["store/rush.png", "store/solo.png", "store/duel.png", "store/table.png", "store/title.png"]
+web_play = true
+
+[names]
+zh-CN = "弹珠翻盘"
+
+[descriptions]
+zh-CN = "撞墙蓄力，翻色抢地，追上对手一口吞掉。单人对战电脑时，自己把握闪电、巨化和分身的时机。也能叫上朋友，2～5 人共用一台掌机，看看谁的弹珠能留到最后。"
+
+[about]
+en = "store/about.en.md"
+zh-CN = "store/about.zh-CN.md"
+
+[[packages]]
+target = "aarch64-unknown-linux-gnu"
+tier = "lite"
+entry = "bin/marble-flip"
+
+[[packages]]
+target = "wasm32-unknown-emscripten"
+tier = "full"
+entry = "index.html"
+
+[[controls]]
+button = "dpad"
+action = "Choose, adjust seats or coins, aim items or seek in Lab"
+actions = { zh-CN = "菜单选择、调整人数和金币。试验台上下选队，左右回放" }
+
+[[controls]]
+button = "a"
+action = "Confirm or use Bolt"
+actions = { zh-CN = "确认或使用闪电" }
+
+[[controls]]
+button = "b"
+action = "Back or open the pause menu"
+actions = { zh-CN = "返回或打开暂停菜单" }
+
+[[controls]]
+button = "x"
+action = "Use Giant"
+actions = { zh-CN = "使用巨化" }
+
+[[controls]]
+button = "y"
+action = "Use Split"
+actions = { zh-CN = "使用分身" }
+
+[[controls]]
+button = "l"
+action = "Slow down or remove a player in the lobby"
+actions = { zh-CN = "减速，开桌时移除玩家" }
+
+[[controls]]
+button = "r"
+action = "Speed up or add a player in the lobby"
+actions = { zh-CN = "加速，开桌时添加玩家" }
+
+[[controls]]
+button = "start"
+action = "Start a round, pause or resume"
+actions = { zh-CN = "开球、暂停或继续" }
+
+[[controls]]
+button = "select"
+action = "Switch between English and Simplified Chinese"
+actions = { zh-CN = "切换中英文" }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Marble Flip · 弹珠翻盘 · Gizlet</title>
+<meta name="theme-color" content="#191d31">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./handheld.css">
+<main class="handheld">
+  <section class="bezel" aria-label="Game screen">
+    <div class="screen"><canvas id="canvas" width="1024" height="576" tabindex="0" aria-label="Marble Flip · 弹珠翻盘"></canvas><p id="status" role="status">Loading…</p></div>
+  </section>
+  <div class="badge" aria-hidden="true">
+    <svg width="100" height="54" viewBox="0 0 100 54" fill="none" stroke="#191d31" stroke-width="3" stroke-linecap="round">
+      <path d="M1 29h13M6 38h13M86 13h11M89 23h10"/>
+      <circle cx="35" cy="31" r="19" fill="#ff7666"/>
+      <circle cx="69" cy="20" r="16" fill="#75bfff"/>
+      <path d="M26 24l2-3 4-1M62 13l3-2" stroke="#fff" stroke-width="4"/>
+      <path d="M34 29v4m9-6v4m16-11 3 2-2 3m10-6-2 3 2 3"/>
+      <path d="M46 4v6m-5-3 4 4m4 0 4-4" stroke="#94540c"/>
+    </svg>
+    <strong>MARBLE</strong><span>FLIP</span>
+  </div>
+  <div class="grip left" role="group" aria-label="Left game controls">
+    <button class="shoulder" data-button="l">L</button>
+    <div class="pad">
+      <button data-button="up" aria-label="Up">▲</button><button data-button="left" aria-label="Left">◀</button>
+      <button data-button="right" aria-label="Right">▶</button><button data-button="down" aria-label="Down">▼</button>
+    </div>
+    <button class="system" data-button="select">SELECT</button>
+  </div>
+  <div class="grip right" role="group" aria-label="Right game controls">
+    <button class="shoulder" data-button="r">R</button>
+    <div class="face">
+      <button data-button="x">X</button><button data-button="y">Y</button><button data-button="a">A</button><button data-button="b">B</button>
+    </div>
+    <button class="system" data-button="start">START</button>
+  </div>
+  <button id="key-labels" type="button" aria-pressed="false"><span aria-hidden="true">⌨</span> <span id="key-labels-title">Key labels</span></button>
+</main>
+<script type="importmap">{ "imports": { "gizlet-input": "/sdk/input/1.js" } }</script>
+<script type="module" src="./handheld.js"></script>
+<noscript>Marble Flip needs JavaScript and WebAssembly.</noscript>
+</html>
